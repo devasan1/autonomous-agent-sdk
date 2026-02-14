@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+*.whl
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.jbeval/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment / secrets
+.env
+examples/.env
+
+# Checkpoints
+checkpoints/
+
+# Testing / coverage
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Lock file (library — not committed)
+uv.lock
+
+# Docs (personal use, not published)
+docs/
