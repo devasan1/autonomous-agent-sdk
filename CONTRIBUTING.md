@@ -84,3 +84,6 @@ Be kind, be respectful, be constructive. We're all here to build something great
 ---
 
 Questions? Open an [issue](https://github.com/sontianye/nexus/issues) or start a [discussion](https://github.com/sontianye/nexus/discussions).
+# Contributing
+
+Contributions are welcome! Please open an issue or submit a pull request.
